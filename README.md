@@ -42,4 +42,4 @@ Practical MBA materials covering prompt design, agent workflows, prompt versioni
 
 ## Contact
 
-You can reach me through [GitHub](https://github.com/Esphios).
+You can reach me through [Linkedin](https://www.linkedin.com/in/eduardordelima/).
