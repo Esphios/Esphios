@@ -30,6 +30,8 @@ Backend for an integrated hotel-management capstone project, connecting hotel op
 
 .NET 10 service for batch currency conversion using European Central Bank rates, with a 24-hour cache, stale-cache fallback, and automated tests.
 
+In a [reproducible local benchmark](https://github.com/Esphios/CurrencyConversionAPI#performance), it handled about 13,800 requests per second with a 95th-percentile latency of 2.5 ms. Caching cut a rate lookup of about 200 ms down to a 0.3 ms response.
+
 ## Technical focus
 
 | Area | Technologies |
@@ -39,14 +41,6 @@ Backend for an integrated hotel-management capstone project, connecting hotel op
 | Frontend | TypeScript, Vue, React |
 | Cloud & delivery | Google Cloud, Docker, GitHub Actions |
 | AI engineering | LangChain, LangGraph, prompt engineering, LLM evaluation |
-
-## Engineering principles
-
-- APIs with clear contracts and operational safeguards
-- Measurable performance improvements instead of speculative optimization
-- Automation that removes repetitive work
-- Documentation that helps the next person make a safe change
-- AI systems with versioned prompts, evaluation, and observability
 
 ## Let’s connect
 
