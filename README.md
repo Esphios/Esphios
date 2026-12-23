@@ -18,12 +18,6 @@ I am currently pursuing an MBA in Software Engineering with AI at Full Cycle.
 
 ## Featured work
 
-### [Translation Workbench](https://github.com/Esphios/translation-workbench)
-
-An extensible Korean-to-English translation pipeline built as a portfolio project. It combines deterministic ingest and segmentation, provider-backed translation, retrieval, QA, review workflows, memory synchronization, SQLite state, EPUB packaging, and an optional FastAPI review API.
-
-The public repository contains the reusable software and tests only; private source material, credentials, and generated project artifacts are excluded.
-
 ### [D&D 5e Spells](https://github.com/Esphios/DnDSpellsSolution)
 
 Full-stack .NET 10 reference application with layered architecture, Entity Framework Core, SQL Server, background processing, and a Vue 3 frontend.
@@ -35,10 +29,6 @@ Backend for an integrated hotel-management capstone project, connecting hotel op
 ### [Currency Conversion API](https://github.com/Esphios/CurrencyConversionAPI)
 
 .NET 10 service for batch currency conversion using European Central Bank rates, with a 24-hour cache, stale-cache fallback, and automated tests.
-
-### [Prompt Engineering](https://github.com/Esphios/prompt-engineering)
-
-Practical MBA materials covering prompt design, agent workflows, prompt versioning, LangChain, LangGraph, observability, and evaluation.
 
 ## Technical focus
 
