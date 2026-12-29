@@ -1,47 +1,53 @@
-<div align="center">
-
 # Eduardo Lima
 
-### Backend systems · automation · applied AI
+### Full Stack Developer, back-end focused
 
-I design reliable APIs, data-intensive services, and AI-assisted workflows with a strong focus on clear contracts, measurable behavior, and maintainable delivery.
+C# and .NET · Python · Vue and React · PostgreSQL · Google Cloud
 
-[LinkedIn](https://www.linkedin.com/in/eduardordelima/) · [GitHub](https://github.com/Esphios)
+Brazil · Remote (UTC-3) · English C1, Portuguese native
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/eduardordelima/)
 
-## About me
+I build and maintain APIs, data-heavy services, and the web applications around them. Some of my work:
 
-I work across C#, .NET, Python, Node.js, SQL, and Google Cloud. My recent work includes API security, performance tuning, geospatial features, cloud integrations, prompt engineering, and evaluation pipelines.
+- **Cut an invoice processing routine from about 6 hours to under 5 minutes** by moving it to an asynchronous design.
+- **Optimized dynamic PostgreSQL searches** with indexing and partitioning, backed by performance analysis and load testing.
+- **Built geospatial search features**, including heat maps, radius search, and polygon selection.
+- **Resolved production incidents** in payment, email, and SMS integrations.
 
-I am currently pursuing an MBA in Software Engineering with AI at Full Cycle.
+I am a Google Cloud Certified Associate Cloud Engineer and am finishing an MBA in Software Engineering with AI at Full Cycle, expected in February 2027.
 
-## Featured work
-
-### [D&D 5e Spells](https://github.com/Esphios/DnDSpellsSolution)
-
-Full-stack .NET 10 reference application with layered architecture, Entity Framework Core, SQL Server, background processing, and a Vue 3 frontend.
-
-### [HOptimum API](https://github.com/Esphios/HOptimumAPI)
-
-Backend for an integrated hotel-management capstone project, connecting hotel operations and devices through an Express API, MongoDB, authentication, health checks, and WebSocket communication.
+## Featured projects
 
 ### [Currency Conversion API](https://github.com/Esphios/CurrencyConversionAPI)
 
-.NET 10 service for batch currency conversion using European Central Bank rates, with a 24-hour cache, stale-cache fallback, and automated tests.
+.NET 10 service that converts batches of amounts using European Central Bank rates. If the bank's feed goes down, it falls back to the rates it already has cached.
 
-In a [reproducible local benchmark](https://github.com/Esphios/CurrencyConversionAPI#performance), it handled about 13,800 requests per second with a 95th-percentile latency of 2.5 ms. Caching cut a rate lookup of about 200 ms down to a 0.3 ms response.
+In a [reproducible local benchmark](https://github.com/Esphios/CurrencyConversionAPI#performance), it handled about 13,800 requests per second with a 95th-percentile latency of 2.5 ms.
 
-## Technical focus
+`C#` `ASP.NET Core` `xUnit` `Docker` `GitHub Actions`
+
+### [HOptimum](https://github.com/Esphios/HOptimum)
+
+Hotel system that connects a mobile app, RFID door locks, and license plate recognition to one backend. Built by a team of four as our Computer Engineering capstone.
+
+I wrote the [backend API](https://github.com/Esphios/HOptimumAPI): bookings, staff roles, device authentication, and real-time notifications over WebSocket.
+
+`Node.js` `Express` `MongoDB` `WebSocket`
+
+### [D&D 5e Spells](https://github.com/Esphios/DnDSpellsSolution)
+
+Full stack application that imports, stores, and searches Dungeons & Dragons spells, with a scheduled import job and a Vue frontend.
+
+`C#` `ASP.NET Core` `EF Core` `SQL Server` `Hangfire` `Vue 3` `TypeScript`
+
+## Skills
 
 | Area | Technologies |
 | --- | --- |
-| Backend | C#, .NET, Node.js, Python, REST APIs |
-| Data | PostgreSQL, SQL Server, MongoDB, Entity Framework Core |
-| Frontend | TypeScript, Vue, React |
-| Cloud & delivery | Google Cloud, Docker, GitHub Actions |
-| AI engineering | LangChain, LangGraph, prompt engineering, LLM evaluation |
-
-## Let’s connect
-
-The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/eduardordelima/).
+| Back-end | C#, .NET, ASP.NET Core, Entity Framework, Python, FastAPI, Node.js |
+| Front-end | Vue, React, Angular, TypeScript |
+| Data | PostgreSQL, SQL Server, MySQL, Oracle, MongoDB |
+| Cloud and DevOps | Google Cloud, Kubernetes (GKE), Docker, GitHub Actions, Azure DevOps |
+| Quality | xUnit, Moq, pytest, integration and load testing |
+| Applied AI (MBA and personal projects) | LangChain, LangGraph, RAG, MCP, Google ADK, LLM evaluation |
